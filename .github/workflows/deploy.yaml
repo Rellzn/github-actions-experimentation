@@ -14,7 +14,7 @@ jobs:
 
     test:
       needs build
-      runs on: ubuntu-latest
+      runs-on: ubuntu-latest
       steps:
         -name: Test Web App
         run: echo "Test Web App"
