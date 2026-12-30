@@ -17,5 +17,5 @@ jobs:
     test:
       runs on: ubuntu-latest
       steps:
-        -name: Build Test App
-        run: echo "Build Test App"
+        -name: Test Web App
+        run: echo "Test Web App"
