@@ -3,9 +3,7 @@ name: Deploy Web App
 on: 
   push:
     branches:
-      - main
       - master
-      - staging
 
 jobs:
   build:
@@ -15,6 +13,7 @@ jobs:
       run: echo "Build Web App"
 
     test:
+      needs build
       runs on: ubuntu-latest
       steps:
         -name: Test Web App
